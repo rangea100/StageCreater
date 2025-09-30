@@ -1,0 +1,130 @@
+[gd_scene load_steps=2 format=3 uid="uid://cdhsoygf7t3cw"]
+
+[ext_resource type="Script" uid="uid://dn2jd1gcsg41c" path="res://addons/StageCreater/scripts/inspecter.gd" id="1_rn7bl"]
+
+[node name="inspecter" type="VBoxContainer"]
+offset_left = 84.0
+offset_top = 166.0
+offset_right = 210.0
+offset_bottom = 252.0
+script = ExtResource("1_rn7bl")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="X" type="Control" parent="."]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="SpainBox" type="SpinBox" parent="X"]
+layout_mode = 2
+offset_top = 4.0
+offset_right = 126.0
+offset_bottom = 35.0
+max_value = 1152.0
+step = 0.01
+
+[node name="Label" type="Label" parent="X"]
+layout_mode = 0
+offset_left = -13.0
+offset_top = 5.0
+offset_bottom = 35.0
+text = "X"
+vertical_alignment = 1
+
+[node name="Y" type="Control" parent="."]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="SpainBox" type="SpinBox" parent="Y"]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 126.0
+offset_bottom = 35.0
+max_value = 1152.0
+step = 0.01
+
+[node name="Label" type="Label" parent="Y"]
+layout_mode = 0
+offset_left = -12.0
+offset_top = 5.0
+offset_bottom = 35.0
+text = "y"
+vertical_alignment = 1
+
+[node name="Rotation" type="Control" parent="."]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="SpainBox" type="SpinBox" parent="Rotation"]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 126.0
+offset_bottom = 35.0
+min_value = -360.0
+max_value = 360.0
+step = 0.1
+
+[node name="HSlider" type="HSlider" parent="Rotation"]
+layout_mode = 2
+offset_top = 25.0
+offset_right = 107.0
+offset_bottom = 41.0
+min_value = -360.0
+max_value = 360.0
+step = 0.1
+
+[node name="Label" type="Label" parent="Rotation"]
+layout_mode = 0
+offset_left = -64.0
+offset_top = 6.0
+offset_bottom = 35.0
+text = "rotation"
+vertical_alignment = 1
+
+[node name="SizeX" type="Control" parent="."]
+visible = false
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="SpainBox" type="SpinBox" parent="SizeX"]
+layout_mode = 2
+offset_top = 4.0
+offset_right = 126.0
+offset_bottom = 35.0
+max_value = 1152.0
+step = 0.01
+value = 40.0
+
+[node name="Label" type="Label" parent="SizeX"]
+layout_mode = 0
+offset_left = -40.0
+offset_top = 5.0
+offset_right = 1.0
+offset_bottom = 35.0
+text = "SizeX"
+vertical_alignment = 1
+
+[node name="SizeY" type="Control" parent="."]
+visible = false
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="SpainBox" type="SpinBox" parent="SizeY"]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 126.0
+offset_bottom = 35.0
+max_value = 1152.0
+step = 0.01
+value = 40.0
+
+[node name="Label" type="Label" parent="SizeY"]
+layout_mode = 0
+offset_left = -40.0
+offset_top = 5.0
+offset_right = -1.0
+offset_bottom = 35.0
+text = "Sizey"
+vertical_alignment = 1

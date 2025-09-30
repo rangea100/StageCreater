@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="StageObject" load_steps=2 format=3 uid="uid://bc0ehwgft4ko5"]
+
+[ext_resource type="Script" uid="uid://b0fdlvja75t47" path="res://Script/Stage.gd" id="1_0urgt"]
+
+[resource]
+script = ExtResource("1_0urgt")
+Goal_pos = Vector2(730.5, 569.5)
+Start_pos = Vector2(417, 77)
+bar_pos = Vector2(590, 401)
+Jikan = 5.0
+GoalBar = false
+GoalGuard = false
+Bumper = true
+Bumper_Pos = Vector2(586, 340)
+Gate = true
+Gate_pos = Vector2(522, 329)
+Gate_size = Vector2(50, 50)
+Force = Vector2(0, 0)
+friction = 0.3
+bounce = 0.2
+gravity = 0.8
